@@ -11,6 +11,10 @@
 
 [Quick Start](#-quick-start) • [Demo Videos](#-demo-videos--assembly) • [Features](#-features) • [Hardware & Wiring](#-hardware--pinout) • [Roadmap](#-future-expansion)
 
+<br/>
+
+![Sparky Live Demo](media/sparky_demo.gif)
+
 </div>
 
 ---
