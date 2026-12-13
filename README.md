@@ -1,34 +1,52 @@
-# Sparky — Living AI 4-Legged Robotic Pet
+# 🐾 Sparky — Low-Cost Arduino Uno Living AI Robotic Pet
 
-A low-cost, expressive 4-legged robotic pet powered by an **Arduino Uno**, **4× SG90 micro servos**, and a **Python Localhost AI Studio** (`localhost:8090`).
+> **An expressive, autonomous 4-legged AI robotic pet built with an ultra-low-cost Arduino Uno + 4× SG90 micro servos — bringing commercial-grade lifelike behaviors (normally $500–$3,000+) to a DIY budget.**
 
-## Features
-- **Full `0°–180°` SG90 Kinematics:** `500–2500 µs` pulse range, `50 Hz` non-blocking gait engine, and exponential muscle-like smoothing.
-- **Always-Live Natural Pet Mode:** Continuous organic breathing and randomized micro-behaviors (curious tilt, paw tap, happy mini-wag) on boot.
+---
+
+## Why Sparky? (Low-Cost Innovation)
+Commercial AI robot pets like Sony Aibo or Loona cost hundreds to thousands of dollars. **Sparky** achieves lifelike personality, smooth locomotion, voice control, and webcam vision using only **one Arduino Uno** and **four standard SG90 9g servos**, paired with a **local Python AI Studio (`localhost:8090`)** running on any laptop.
+
+## Key Features
+- **Ultra-Low-Cost Hardware:** Just 1× Arduino Uno, 4× SG90 servos (`0°–180°`), and a `5V–6V` power supply.
+- **Always-Live Natural Pet Engine:** Never sits frozen like a statue — continuously breathes and performs organic micro-behaviors (curious tilts, paw taps, happy mini-wags) even on battery without a PC.
+- **Full `0°–180°` SG90 Kinematics:** `500–2500 µs` PWM range, `50 Hz` non-blocking gait engine, and exponential muscle-like smoothing.
 - **5 Walking Gaits:** Fast Diagonal Trot, 4-Beat High-Traction Crawl, Gallop Bound, Tank-Turn Pivot (Left/Right), and Side Crab Shuffle.
 - **20+ Expressive Actions:** Puppy Handshake, High Five, Wave Hello, Sit, Lie Down, Play Bow, Beg Tall, Happy Dance, Wag, Dig, Hop, Stretch, Wet-Dog Shake, Spin 360°, Curious Tilt, Startle, Combo Trick, and Sleep.
-- **EEPROM Calibration (No Re-Flashing):** Reassign pins (`13, 12, 11, 9`) to `FL/FR/BL/BR`, flip leg direction (`+1/-1`), and adjust center trim live from the Web UI.
-- **Living AI Studio (`pet_controller.py`):** Animated Vector-style Canvas eyes, Voice Input + TTS + Web Audio robotic chirps, Webcam motion-reactive Pet Vision, Bond XP & Treats, and optional local Ollama LLM support.
+- **Zero-Reflash EEPROM Calibration:** Reassign pins (`13, 12, 11, 9`) to `FL/FR/BL/BR`, flip leg direction (`+1/-1`), and tune center trim live from the browser.
+- **Living AI Studio (`localhost:8090`):** Vector-style animated Canvas eyes, Voice Input + TTS + Web Audio robotic chirps, Webcam motion-reactive Pet Vision, persistent Bond XP & Treats (`pet_memory.json`), and optional local Ollama LLM support.
 
-## Hardware Pinout (Default)
-| Leg Role | Arduino Uno Pin |
+---
+
+## Low-Cost Hardware BOM & Pinout
+| Component | Specification | Notes |
+| :--- | :--- | :--- |
+| **Microcontroller** | Arduino Uno (ATmega328P) | Real-time `50 Hz` servo & gait spine |
+| **Actuators** | 4× TowerPro SG90 9g Micro Servos | Full `0°–180°` travel (`500–2500 µs`) |
+| **Power** | External `5V–6V` (`2A+`) DC / Battery | **Common GND** connected to Uno `GND` |
+
+| Default Leg Role | Arduino Uno Pin |
 | :--- | :--- |
 | Front-Left (`FL`) | Pin `13` |
 | Front-Right (`FR`) | Pin `12` |
 | Back-Left (`BL`) | Pin `11` |
 | Back-Right (`BR`) | Pin `9` |
 
-> **Power Note:** Power the 4 servos with an external `5V–6V` (`2A+`) supply and connect **Common GND** to the Arduino Uno `GND`.
+*(Pins can be reassigned live in the Web UI and saved to EEPROM.)*
+
+---
 
 ## Quick Start
-1. Open `robo_pet_quadruped/robo_pet_quadruped.ino` in **Arduino IDE** and upload to your **Arduino Uno**.
-2. Install Python dependency and start the Localhost AI Studio:
+1. **Upload Firmware:** Open `robo_pet_quadruped/robo_pet_quadruped.ino` in **Arduino IDE**, select `Arduino Uno`, and click **Upload**.
+2. **Start Localhost AI Studio:**
    ```bash
    pip install -r requirements.txt
    python pet_controller.py
    ```
-3. Open **http://localhost:8090** in your browser and click **Connect**.
+3. **Connect & Play:** Open **http://localhost:8090** (or the LAN URL printed for your phone), select your COM port, and click **Connect**.
 
-## Docs
-- `docs/Sparky_Product_Development_Guide.pdf`
-- `docs/Sparky_AI_Robotic_Pet_Presentation.pptx`
+---
+
+## Documentation & Presentation
+- [Product Development Guide (PDF)](docs/Sparky_Product_Development_Guide.pdf)
+- [Project Presentation (PPTX)](docs/Sparky_AI_Robotic_Pet_Presentation.pptx)
