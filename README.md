@@ -50,3 +50,12 @@ Commercial AI robot pets like Sony Aibo or Loona cost hundreds to thousands of d
 ## Documentation & Presentation
 - [Product Development Guide (PDF)](docs/Sparky_Product_Development_Guide.pdf)
 - [Project Presentation (PPTX)](docs/Sparky_AI_Robotic_Pet_Presentation.pptx)
+
+---
+
+## Demo Videos & Assembly Diagram
+![4-Leg SG90 Quadruped Assembly Diagram](media/sg90_quadruped_assembly_diagram.jpg)
+
+- [Demo Video 1](media/sparky_demo_1.mp4)
+- [Demo Video 2](media/sparky_demo_2.mp4)
+- [Demo Video 3](media/sparky_demo_3.mp4)
