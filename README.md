@@ -57,6 +57,15 @@ Commercial AI robotic pets cost **$450 to $3,000+**. **Sparky** brings expressiv
 * **Persistent Bond & Care:** Pet head, give treats, play ball, and earn Bond XP/Levels (`pet_memory.json`).
 * **Offline-First AI:** Works 100% offline with built-in NLP, and automatically upgrades to **Ollama** (`localhost:11434`) when available.
 
+#### Localhost Web & Keyboard Controls
+| Control Group | Available Controls |
+| :--- | :--- |
+| **Walking D-Pad** | Trot Fwd (`F`), Trot Back (`B`), Crawl Fwd (`CR`), Crawl Back (`CB`), Turn Left (`L`), Turn Right (`R`), Side Left (`SL`), Side Right (`SR`), Stop (`S`) |
+| **Keyboard Shortcuts** | `W` / `A` / `S` / `D` or **Arrow Keys** to walk, **`Space`** to stop |
+| **Pet Actions** | Handshake (`HS`), High Five (`HI5`), Wave (`H`), Sit (`SIT`), Lie Down (`LIE`), Play Bow (`BOW`), Beg (`BEG`), Dance (`D`), Wag (`SW`), Hop (`JU`), Stretch (`ST`), Wet Shake (`WK`), Spin 360° (`SP`), Combo Trick (`TRK`), Sleep (`Z`) |
+| **AI & Care** | **🧠 Auto AI**, **👁️ Vision**, **🫳 Pet**, **🍖 Treat**, **🎾 Play**, **🎤 Voice**, **🔊 TTS**, Chat Input |
+| **EEPROM Calibration** | **Wiggle Pin (`13/12/11/9`)**, **Pin Map (`FL/FR/BL/BR`)**, **Flip Dir**, **Center Trim (`-30°..+30°`)**, **Speed**, **Stride**, **Live `-90°..+90°` Sliders** |
+
 ---
 
 ## 🔧 Hardware & Pinout
